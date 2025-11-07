@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bitchat Reserve – Crafted Spirits</title>
+    <link rel="preload" href="assets/hero-loop.mp4" as="video" type="video/mp4">
+    <link rel="preload" href="assets/bottle.svg" as="image" type="image/svg+xml">
+    <link rel="preload" href="assets/presentation-box.svg" as="image" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#home">Skip to content</a>
+    <nav class="main-nav" aria-label="Primary">
+        <div class="brand">Bitchat Reserve</div>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul id="nav-links" data-open="false">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#premium-spirits">Premium spirits</a></li>
+            <li><a href="#recipes">Recipes</a></li>
+            <li><a href="#our-history">Our history</a></li>
+            <li><a href="#where-to-buy">Where to buy</a></li>
+            <li><a href="#contact-us">Contact us</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="home" class="hero" data-bottle-stage="hero">
+            <video class="hero-video" playsinline autoplay muted preload="metadata" poster="assets/presentation-box.svg" data-autoplay-once>
+                <source src="assets/hero-loop.mp4" type="video/mp4">
+                <img src="assets/bottle.svg" alt="Bitchat Reserve bottle" loading="lazy">
+            </video>
+            <div class="hero-overlay">
+                <h1>Elevate the evening.</h1>
+                <p>Discover the golden standard of premium spirits, meticulously distilled for discerning palates.</p>
+                <div class="cta-group">
+                    <a class="cta primary" href="#premium-spirits">Explore our reserve</a>
+                    <a class="cta secondary" href="#where-to-buy">Find your bottle</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="floating-bottle stage-hero" aria-hidden="true">
+            <img src="assets/bottle.svg" alt="" loading="lazy">
+        </div>
+
+        <section id="premium-spirits" class="panel" data-bottle-stage="premium">
+            <div class="content">
+                <h2>Premium spirits</h2>
+                <p>Small-batch distillations coaxed through copper columns deliver a depth of character that rivals the finest cellars. Our master blender curates every note—floral top notes, caramel mids, and a lasting ember finish.</p>
+                <p class="accent">Gold-standard craft, sealed in every bottle.</p>
+            </div>
+        </section>
+
+        <section id="recipes" class="panel" data-bottle-stage="recipes">
+            <div class="content two-column">
+                <h2>Signature recipes</h2>
+                <p>Pair Bitchat Reserve with hand-picked botanicals for a modern twist on timeless cocktails. Our mixologists highlight the silky texture with smoldering citrus and velvet bitters.</p>
+                <ul class="recipe-list">
+                    <li><span>Golden Reverie</span> – Reserve, smoked honey, saffron mist.</li>
+                    <li><span>Silk Ember</span> – Reserve, vermouth rouge, cacao bitters.</li>
+                    <li><span>Nightfall Spritz</span> – Reserve, charred grapefruit, sparkling rosé.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section id="our-history" class="panel" data-bottle-stage="history">
+            <div class="content">
+                <h2>Our history</h2>
+                <p>Inspired by the underground salons of 1920s Paris, Bitchat Reserve traces its lineage through generations of artisans. Each cask is signed by the master distiller responsible for its nuances.</p>
+                <p>Decades of tradition converge with contemporary techniques to produce our award-winning blends.</p>
+            </div>
+        </section>
+
+        <section id="where-to-buy" class="panel" data-bottle-stage="dock">
+            <div class="content with-visual">
+                <div>
+                    <h2>Where to buy</h2>
+                    <p>Secure your bottle from curated boutiques and premium retailers worldwide. Enter your city to discover a trusted partner near you.</p>
+                    <form class="store-locator" action="#">
+                        <label for="city">City</label>
+                        <input id="city" name="city" type="text" placeholder="Paris" autocomplete="address-level2">
+                        <button type="submit">Search</button>
+                    </form>
+                </div>
+                <figure class="product-dock" data-bottle-dock>
+                    <img src="assets/presentation-box.svg" alt="Bitchat Reserve presentation box" loading="lazy">
+                    <figcaption>Collectors' presentation with midnight lacquer box.</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section id="contact-us" class="panel" data-bottle-stage="footer">
+            <div class="content">
+                <h2>Contact us</h2>
+                <p>Looking to collaborate on an exclusive release or private tasting? Share your vision—our concierge will respond within 24 hours.</p>
+                <form class="contact-form" action="#">
+                    <label for="name">Name</label>
+                    <input id="name" name="name" type="text" required>
+
+                    <label for="email">Email</label>
+                    <input id="email" name="email" type="email" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" required></textarea>
+
+                    <button type="submit">Send message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; <span id="year"></span> Bitchat Reserve. All rights reserved.</p>
+    </footer>
+
+    <noscript>
+        <div class="noscript-message">Enable JavaScript to experience bottle animations and interactive storytelling.</div>
+    </noscript>
+
+    <script src="main.js" defer></script>
+</body>
+</html>

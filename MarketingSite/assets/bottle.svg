@@ -1,0 +1,38 @@
+<svg width="320" height="960" viewBox="0 0 320 960" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Stylized bottle illustration</title>
+  <desc id="desc">A tall elegant spirits bottle with a gold label and red ribbon accent.</desc>
+  <defs>
+    <linearGradient id="glass" x1="160" y1="0" x2="160" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2a2a2a" />
+      <stop offset="0.5" stop-color="#0f0f0f" />
+      <stop offset="1" stop-color="#1a1a1a" />
+    </linearGradient>
+    <linearGradient id="highlight" x1="220" y1="120" x2="140" y2="680" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f6f1d3" stop-opacity="0.7" />
+      <stop offset="1" stop-color="#f6f1d3" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="label" x1="160" y1="360" x2="160" y2="620" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#f4d884" />
+      <stop offset="1" stop-color="#d4af37" />
+    </linearGradient>
+  </defs>
+  <g filter="url(#shadow)">
+    <rect x="80" y="140" width="160" height="640" rx="42" fill="url(#glass)" stroke="#3a3a3a" stroke-width="6" />
+    <rect x="114" y="70" width="92" height="110" rx="18" fill="#131313" stroke="#3a3a3a" stroke-width="5" />
+    <rect x="126" y="40" width="68" height="48" rx="12" fill="#b80f0a" />
+    <rect x="104" y="360" width="112" height="260" rx="24" fill="url(#label)" stroke="#f6f1d3" stroke-width="4" />
+    <rect x="118" y="408" width="84" height="80" rx="14" fill="#0a0a0a" opacity="0.65" />
+    <path d="M118 580h84v36c0 18.8-15.2 34-34 34h-16c-18.8 0-34-15.2-34-34v-36z" fill="#b80f0a" opacity="0.35" />
+    <path d="M160 170c-14 0-24 10-24 24v44h48v-44c0-14-10-24-24-24z" fill="#111" />
+    <path d="M160 170c-14 0-24 10-24 24v8c8-6 16-9 24-9s16 3 24 9v-8c0-14-10-24-24-24z" fill="#272727" />
+    <ellipse cx="160" cy="702" rx="76" ry="22" fill="#000" opacity="0.25" />
+    <path d="M160 162c-22 0-38-30-38-58 0-18 12-32 38-32s38 14 38 32c0 28-16 58-38 58z" fill="#1f1f1f" />
+    <rect x="120" y="120" width="80" height="36" rx="12" fill="#d4af37" opacity="0.8" />
+  </g>
+  <rect x="96" y="180" width="128" height="540" rx="36" fill="url(#highlight)" />
+  <defs>
+    <filter id="shadow" x="40" y="20" width="240" height="860" color-interpolation-filters="sRGB">
+      <feDropShadow dx="0" dy="20" stdDeviation="18" flood-color="#000" flood-opacity="0.55" />
+    </filter>
+  </defs>
+</svg>
